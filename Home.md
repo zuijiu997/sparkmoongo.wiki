@@ -1,2 +1,3 @@
 [spark sql 写入mysql 几种模式说明，包括overwrite不删表的实现](https://blog.csdn.net/qq_42012160/article/details/88816985)<br>
 [spark 连接hive](https://blog.csdn.net/weixin_41804049/article/details/85063829)<br>
+[structure stream 读取kafka，读取后数据的schema](https://www.cnblogs.com/xing901022/p/9141334.html)<br>
