@@ -4,4 +4,5 @@
 [spark处理kafka数据重复方案](https://blog.csdn.net/u010670689/article/details/80320201)<br>
 [Spark Structured Streaming 2.4 踩的一些坑](https://www.jianshu.com/p/05ee020dfadc)<br>
 [Spark的那些事(二)Structured streaming中Foreach sink的用法](https://www.imooc.com/article/267487)<br>
-[spark on yarn 日志](https://blog.csdn.net/qq_35022142/article/details/79931842)
+[spark on yarn 日志](https://blog.csdn.net/qq_35022142/article/details/79931842)<br>
+[yarn 日志（可用）](https://blog.csdn.net/nysyxxg/article/details/54949295)
